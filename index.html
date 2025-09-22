@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <link rel="stylesheet" href="assets/css/styles.css">
+
+        <!-- =====BOX ICONS===== -->
+        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+        <title>Portfolio-Muneeb</title>
+    </head>
+    <body>
+        <!--===== HEADER =====-->
+        <header class="l-header">
+            <nav class="nav bd-grid">
+                <div>
+                    <a href="#" class="nav__logo">Muneeb</a>
+                </div>
+
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a href="#home" class="nav__link active-link">Home</a></li>
+                        <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                        <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                        <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                        <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <main class="l-main">
+            <!--===== HOME =====-->
+            <section class="home section" id="home">
+                <div class="home__container bd-grid">
+                    <div class="home__data">
+                        <h1 class="home__title">Hi,<br>I'am <span class="home__title-color">Muneeb Alam</span><br> AI Software Engineer</h1>
+
+                        <a href="assets/resume/Muneeb_Alam_Resume.pdf" class="button" target="_blank" download="Muneeb_Alam_Resume.pdf">Resume</a>
+                        
+                        <div class="home__social">
+                            <a href="https://www.linkedin.com/in/muneeb-alam-203014161/" class="home__social-icon" target="_blank"><i class='bx bxl-linkedin'></i></a>
+                            <a href="https://mail.google.com/mail/?view=cm&to=mmuneeb.alam09@gmail.com&su=Hello%20from%20your%20Portfolio&body=Hi%20Muneeb,%0A%0AI%20visited%20your%20portfolio%20and%20would%20like%20to%20connect.%0A%0ABest%20regards," class="home__social-icon" target="_blank"><i class='bx bx-envelope'></i></a>
+                            <a href="https://github.com/M-MuneebAlam" class="home__social-icon" target="_blank"><i class='bx bxl-github' ></i></a>
+                        </div>
+                    </div>
+
+                    <div class="home__img">
+                        <svg class="home__blob" viewBox="0 0 479 380" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                            <mask id="mask0" mask-type="alpha">
+                                <path d="M60.2 105.6C85.8 55.2 142.5 38.9 192.8 25.4C237.1 13.5 285.6 2.8 325.4 20.8C367.2 39.8 390.8 80.2 396.5 122.1C401.8 161.2 383.2 196.8 357.8 228.9C329.4 264.8 296.1 300.2 248.6 302.4C196.8 304.8 150.2 273.9 116.9 234.8C82.1 193.6 39.8 159.2 60.2 105.6Z"/>
+                            </mask>
+                            <g mask="url(#mask0)">
+                                <path d="M60.2 105.6C85.8 55.2 142.5 38.9 192.8 25.4C237.1 13.5 285.6 2.8 325.4 20.8C367.2 39.8 390.8 80.2 396.5 122.1C401.8 161.2 383.2 196.8 357.8 228.9C329.4 264.8 296.1 300.2 248.6 302.4C196.8 304.8 150.2 273.9 116.9 234.8C82.1 193.6 39.8 159.2 60.2 105.6Z"/>
+                                <image class="home__blob-img" x="45" y="8" href="assets/img/profile-picture.png"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </section>
+
+            <!--===== ABOUT =====-->
+            <section class="about section " id="about">
+                <h2 class="section-title">About</h2>
+
+                <div class="about__container bd-grid">
+                    <div class="about__img">
+                        <img src="assets/img/profile-picture.png" alt="">
+                    </div>
+                    
+                    <div>
+                        <h2 class="about__subtitle">I'am Muneeb</h2>
+                        <p class="about__text">Strong foundation in Python, web development, and databases. Built applications with React/Next.js,
+                                            Django, and FastAPI through personal projects, and contributed to AI/ML projects. Skilled at
+                                            debugging, collaborating in teams, and quickly learning new tools. Currently pursuing a Master's in
+                                            Artificial Intelligence.
+                                        </p>           
+                    </div>                                   
+                </div>
+            </section>
+
+            <!--===== PROJECTS =====-->
+            <section class="projects section" id="projects">
+                <h2 class="section-title">Projects</h2>
+
+                <div class="projects__container bd-grid">
+                    
+                    <!-- Project 1 -->
+                    <div class="project__card">
+                        <div class="project__img">
+                            <img src="assets/img/project1.png" alt="Project 1">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="javascript:void(0)" class="project__link view-image" data-img="assets/img/project1.png" data-title="Personal Finance Tracker">
+                                        <i class='bx bx-search-alt-2'></i>
+                                        <span>View Image</span>
+                                    </a>
+                                    <a href="https://github.com/M-MuneebAlam/django-finance-tracker" class="project__link" target="_blank">
+                                        <i class='bx bxl-github'></i>
+                                        <span>Source Code</span>
+                                    </a>
+                                    <a href="https://muneeb01500.pythonanywhere.com/" class="project__link" target="_blank">
+                                        <i class='bx bx-link-external'></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Personal Finance Tracker</h3>
+                            <p class="project__description">
+                                A comprehensive web application built with Django that helps users track their income and expenses, 
+                                visualize financial data through interactive charts, and manage their personal finances effectively.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech__tag">Django</span>
+                                <span class="tech__tag">HTMX</span>
+                                <span class="tech__tag">Plotly</span>
+                                <span class="tech__tag">SQLite</span>
+                                <span class="tech__tag">Tailwind CSS</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project__card">
+                        <div class="project__img">
+                            <img src="assets/img/project2.png" alt="Project 2">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="javascript:void(0)" class="project__link view-image" data-img="assets/img/project2.png" data-title="AI-Powered SaaS PDF Summarizer">
+                                        <i class='bx bx-search-alt-2'></i>
+                                        <span>View Image</span>
+                                    </a>
+                                    <a href="https://github.com/M-MuneebAlam/nextjs-ai-saas-app" class="project__link" target="_blank">
+                                        <i class='bx bxl-github'></i>
+                                        <span>Source Code</span>
+                                    </a>
+                                    <a href="https://quikgist-ai.vercel.app/" class="project__link" target="_blank">
+                                        <i class='bx bx-link-external'></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">AI-Powered SaaS PDF Summarizer</h3>
+                            <p class="project__description">
+                                AI-powered SaaS app built with Built with Next.js 15 App Router, Clerk for Auth, 
+                                React, OpenAI GPT-4, Gemini, Langchain, Shadcn UI components, Tailwind CSS, NeonDB, UploadThing, TypeScript, TailwindCSS and more
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech__tag">Next.js</span>
+                                <span class="tech__tag">TypeScript</span>
+                                <span class="tech__tag">PostgreSQL</span>
+                                <span class="tech__tag">TailwindCSS</span>
+                                <span class="tech__tag">OpenAI</span>
+                                <span class="tech__tag">LangChain</span>
+                                <span class="tech__tag">Shadcn</span>                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project__card">
+                        <div class="project__img">
+                            <img src="assets/img/project3.png" alt="Project 3">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="javascript:void(0)" class="project__link view-image" data-img="assets/img/project3.png" data-title="Multi-Agent LLM Application">
+                                        <i class='bx bx-search-alt-2'></i>
+                                        <span>View Image</span>
+                                    </a>
+                                    <a href="https://github.com/M-MuneebAlam/multi-agent-llm-app" class="project__link" target="_blank">
+                                        <i class='bx bxl-github'></i>
+                                        <span>Source Code</span>
+                                    </a>
+                                    <a href="https://multi-agent-llm-app-demo.streamlit.app/" class="project__link" target="_blank">
+                                        <i class='bx bx-link-external'></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Multi-Agent LLM Application</h3>
+                            <p class="project__description">
+                                Multi-agent LLM application featuring a simple chatbot, internet search-enabled chatbot, and agentic RAG for document reasoning. 
+                                Integrates with external tools via Zapier MCP server to showcase orchestration and collaboration across specialized agents.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech__tag">Streamlit</span>
+                                <span class="tech__tag">LangChain</span>
+                                <span class="tech__tag">LangGraph</span>
+                                <span class="tech__tag">FAISS</span>
+                                <span class="tech__tag">OpenAI GPT-4</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4
+                    <div class="project__card">
+                        <div class="project__img">
+                            <img src="assets/img/project4.jpg" alt="Project 4">
+                            <div class="project__overlay">
+                                <div class="project__links">
+                                    <a href="javascript:void(0)" class="project__link view-image" data-img="assets/img/project4.jpg" data-title="Task Management System">
+                                        <i class='bx bx-search-alt-2'></i>
+                                        <span>View Image</span>
+                                    </a>
+                                    <a href="#" class="project__link" target="_blank">
+                                        <i class='bx bxl-github'></i>
+                                        <span>Source Code</span>
+                                    </a>
+                                    <a href="#" class="project__link" target="_blank">
+                                        <i class='bx bx-link-external'></i>
+                                        <span>Live Demo</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project__content">
+                            <h3 class="project__title">Task Management System</h3>
+                            <p class="project__description">
+                                Collaborative task management application with team features, deadlines tracking, 
+                                and progress visualization. Built for productivity and team coordination.
+                            </p>
+                            <div class="project__tech">
+                                <span class="tech__tag">TypeScript</span>
+                                <span class="tech__tag">Express.js</span>
+                                <span class="tech__tag">MongoDB</span>
+                                <span class="tech__tag">Socket.io</span>
+                            </div>
+                        </div>
+                    </div> -->
+
+                </div>
+            </section>
+
+            <!--===== SKILLS =====-->
+            <section class="skills section" id="skills">
+                <h2 class="section-title">Skills</h2>
+
+                <div class="skills__container">
+                    <!-- Data Visualization -->
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Data Visualization</h3>
+                        <div class="skills__tags">
+                            <span class="skill__tag">Pandas</span>
+                            <span class="skill__tag">Matplotlib</span>
+                            <span class="skill__tag">Seaborn</span>
+                        </div>
+                    </div>
+
+                    <!-- Web Development -->
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Web Development</h3>
+                        <div class="skills__tags">
+                            <span class="skill__tag">Python</span>
+                            <span class="skill__tag">Django</span>
+                            <span class="skill__tag">FastAPI</span>
+                            <span class="skill__tag">HTML/CSS</span>
+                            <span class="skill__tag">JavaScript</span>
+                            <span class="skill__tag">TypeScript</span>
+                            <span class="skill__tag">React JS</span>
+                            <span class="skill__tag">Next.js</span>
+                            <span class="skill__tag">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- AI/ML Development -->
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">AI/ML Development</h3>
+                        <div class="skills__tags">
+                            <span class="skill__tag">LangChain</span>
+                            <span class="skill__tag">LangGraph</span>
+                            <span class="skill__tag">OpenAI API</span>
+                            <span class="skill__tag">Machine Learning</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools & DevOps -->
+                    <div class="skills__category">
+                        <h3 class="skills__category-title">Tools & DevOps</h3>
+                        <div class="skills__tags">
+                            <span class="skill__tag">Git</span>
+                            <span class="skill__tag">Docker</span>
+                            <span class="skill__tag">MySQL</span>
+                            <span class="skill__tag">PostgreSQL</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--===== CONTACT =====-->
+            <section class="contact section" id="contact">
+                <h2 class="section-title">Contact</h2>
+
+                <div class="contact__container bd-grid">
+                    <form action="https://api.web3forms.com/submit" method="POST" class="contact__form">
+                        <input type="hidden" name="access_key" value="065b1cd7-5bb9-4e94-b208-ad0785ab3687">
+                        <input type="hidden" name="subject" value="New Portfolio Contact Message">
+                        <input type="hidden" name="from_name" value="Portfolio Contact Form">
+                        <input type="text" name="name" placeholder="Name" class="contact__input" required>
+                        <input type="email" name="email" placeholder="Email" class="contact__input" required>
+                        <textarea name="message" cols="0" rows="10" placeholder="Your message..." class="contact__input" required></textarea>
+                        <button type="submit" class="contact__button button">Send Message</button>
+                        <div class="contact__status" id="contact-status"></div>
+                    </form>
+                    
+                    <!-- Social Links -->
+                    <div class="contact__social">
+                        <a href="https://www.linkedin.com/in/muneeb-alam-203014161/" class="contact__social-link" target="_blank">
+                            <i class='bx bxl-linkedin'></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://github.com/M-MuneebAlam" class="contact__social-link" target="_blank">
+                            <i class='bx bxl-github'></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://mail.google.com/mail/?view=cm&to=mmuneeb.alam09@gmail.com&su=Portfolio%20Contact%20-%20Let's%20Connect&body=Hello%20Muneeb,%0A%0AI%20found%20your%20portfolio%20and%20was%20impressed%20by%20your%20work.%20I%20would%20like%20to%20discuss%20potential%20opportunities.%0A%0APlease%20let%20me%20know%20when%20you're%20available.%0A%0ABest%20regards," class="contact__social-link" target="_blank">
+                            <i class='bx bx-envelope'></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!--===== FOOTER =====-->
+        <footer class="footer">
+            <p class="footer__title">Muneeb Alam</p>
+            <div class="footer__social">
+                <a href="https://www.linkedin.com/in/muneeb-alam-203014161/" class="footer__icon" target="_blank"><i class='bx bxl-linkedin' ></i></a>
+                <a href="https://github.com/M-MuneebAlam" class="footer__icon" target="_blank"><i class='bx bxl-github' ></i></a>
+                <a href="https://mail.google.com/mail/?view=cm&to=mmuneeb.alam09@gmail.com&su=Hello%20from%20Portfolio%20Visitor&body=Hi%20Muneeb,%0A%0AI%20came%20across%20your%20portfolio%20and%20would%20love%20to%20connect.%0A%0AThank%20you!" class="footer__icon" target="_blank"><i class='bx bx-envelope' ></i></a>
+            </div>
+            <p class="footer__copy">&#169; 2025 Muneeb Alam. All rights reserved</p>
+        </footer>
+
+        <!-- Image Lightbox Modal -->
+        <div id="image-lightbox" class="lightbox">
+            <div class="lightbox__content">
+                <span class="lightbox__close">&times;</span>
+                <img class="lightbox__image" src="" alt="">
+                <div class="lightbox__caption">
+                    <h3 class="lightbox__title"></h3>
+                </div>
+            </div>
+        </div>
+
+        <!--===== SCROLL REVEAL =====-->
+        <script src="https://unpkg.com/scrollreveal"></script>
+
+        <!--===== MAIN JS =====-->
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
